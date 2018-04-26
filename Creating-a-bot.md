@@ -1,6 +1,3 @@
-Creating a bot
---------------
-
 To use this handler, you need to create your bot on telegram and receive the Bot API access token.
 To do this, start a conversation with **@BotFather**.
 
